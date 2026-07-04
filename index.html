@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style/all.min.css">
+  <link rel="stylesheet" href="style/bootstrap.min.css">
+  <link rel="stylesheet" href="style/main.css">
+  <title>What's For Dinner</title>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+      <div class="container-fluid">
+        <div class="d-flex align-items-center">
+          <div class="icon rounded-5 d-flex align-items-center justify-content-center">
+            <i class="fa-solid fa-utensils text-light"></i>
+          </div>
+          <div>
+            <h1 class="navbar-brand m-0 pb-0">What's For Dinner</h1>
+            <p class="m-0 text-muted">Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#"><i class="fa-solid fa-bookmark"></i> <span
+                  class="d-lg-none ms-2">Saved Recipes</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left"></i><span
+                  class="d-lg-none ms-2">Recent</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i><span
+                  class="d-lg-none ms-2">Settings</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><img src="images/avatar-3.jpg" alt="avatar" class="rounded-5"><span
+                  class="d-lg-none ms-2">Profile</span></a>
+            </li>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Start Main Content -->
+  <main>
+    <section class=" overflow-hidden container">
+      <div class="row g-0 bg-white rounded-4 shadow overflow-hidden">
+        <div class="col-md-6">
+
+          <div class="recipe-img position-relative" id="recipe-img">
+            <img id="recipeImage" src="" alt="recipe" class="w-100 h-100 object-fit-cover">
+            <div class="rating position-absolute top-0 left-0 z-1 m-3 bg-white p-1 rounded-3">
+              <span class="fw-bold fs-6" id="rating"><i class="fa fa-solid fa-star text-warning"></i>4.7</span>
+              <span class="text-muted fs-6" id="reviews">300 reviews</span>
+            </div>
+            <div class="stats position-absolute  d-flex justify-content-around rounded shadow-lg p-2">
+
+              <div class="d-flex flex-column align-items-center">
+                <i class="fa-solid fa-clock"></i>
+                <span class="text-muted" id="prep-time">Prep Time</span>
+                <span id="prep-duration">15 min</span>
+              </div>
+              <div class="d-flex flex-column align-items-center">
+                <i class="fa-solid fa-fire-burner text-danger"></i>
+
+                <span class="text-muted" id="cook-time">Cook Time</span>
+                <span id="cook-duration">15 min</span>
+              </div>
+              <div class="d-flex flex-column align-items-center">
+                <i class="fa-solid fa-users text-primary"></i>
+                <span class="text-muted" id="servings">Servings</span>
+                <span id="people">people</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="recipe-details d-flex flex-column p-3 mt-4 mt-md-0">
+            <div class="d-flex justify-content-between mb-2">
+              <div>
+                <span class="bg-info rounded-3 p-2" id="difficulty">Easy</span>
+                <span class="bg-danger text-light rounded-3 p-2" id="region">Asian</span>
+              </div>
+              <div class="icons">
+                <a href="#" class="text-primary"><i class="fa fa-bookmark"></i></a>
+                <a href="#"><i class="fa fa-share-nodes"></i></a>
+              </div>
+
+
+            </div>
+            <h2 class="mb-0" id="recipe-name">Thai Green Curry</h2>
+            <p class="text-muted m-0" id="recipe-tittle">Vibrant and aromatic curry with vegetables and coconut milk</p>
+          </div>
+
+
+          <ul class="tabs list-unstyled d-flex ms-3" id="tabs">
+            <li class="text-muted">
+              <button class="btn p-0" onclick="switchTabs('ingredients')"><i class="fa-solid fa-list"></i>
+                Ingredients</button>
+            </li>
+            <li class="ms-2 text-muted">
+              <button class="btn p-0" onclick="switchTabs('instructions')"><i class="fa-solid fa-book-open"></i>
+                Instructions</button>
+            </li>
+            <li class="ms-2">
+              <button class="btn p-0" onclick="switchTabs('nutrition')"><i class="fa-solid fa-chart-pie"></i>
+                Nutrition</button>
+            </li>
+            <li class="ms-2">
+              <button class="btn p-0" onclick="switchTabs('tips')"><i class="fa-solid fa-lightbulb"></i> Chef
+                Tips</button>
+            </li>
+          </ul>
+          <div class="tab active ms-2" id="ingredients">
+            <ul class="ingredient-list list-unstyled" id="ingredient-list"></ul>
+          </div>
+
+          <div class="tab ms-2" id="instructions">
+            <ul class="step-list list-unstyled" id="steps-list"></ul>
+          </div>
+
+          <div class="tab ms-2" id="nutrition">
+            <div class="nutrition-grid" id="nutritionGrid"></div>
+          </div>
+
+          <div class="tab ms-2" id="tips">
+            <ul class="tips-list list-unstyled" id="tips-list"></ul>
+          </div>
+          <button class="btn ms-2 text-light" id="btn" onclick="clickHandle()">Try Another Recipe</button>
+        </div>
+      </div>
+
+
+
+
+    </section>
+  </main>
+  <!-- End Main Content -->
+  <script src="js/index.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

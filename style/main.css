@@ -1,0 +1,125 @@
+:root {
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --orange: #ea580c;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #fbf3e3;
+}
+
+/* Start Navbar */
+header nav .icon {
+  width: 40px;
+  height: 40px;
+  background-color: var(--orange);
+}
+header nav div p {
+  font-size: 12px;
+}
+header nav ul li a:hover {
+  color: var(--orange) !important;
+}
+header nav ul li a img {
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--orange);
+}
+/* End Navbar */
+
+/* Start recipe */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+}
+main section {
+  overflow-y: scroll;
+}
+.recipe-img {
+  height: 450px;
+  width: 100%;
+}
+
+.recipe-img img {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.recipe-img .stats {
+  background-color: #fff;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+}
+.recipe-img .stats .fa-clock {
+  color: var(--orange);
+}
+.recipe-img .stats span:first-of-type {
+  font-size: 12px;
+}
+.recipe-details i {
+  color: var(--orange);
+  transition: color 0.15s ease;
+}
+.recipe-details i:hover {
+  color: #c2410c;
+}
+/* End Recipe */
+/* Start tabs  */
+.tab {
+  display: none;
+}
+.tab.active {
+  display: block;
+  background-color: #fff9ed;
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 10px;
+}
+.tabs button {
+  color: #6b7280;
+  font-weight: 600;
+  font-size: 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.tabs button:hover {
+  color: var(--orange);
+}
+.tabs button.tab-btn-active {
+  color: var(--orange);
+  border-bottom: 2px solid var(--orange);
+}
+
+#btn {
+  background-color: var(--orange);
+  border-color: var(--orange);
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 10px 20px;
+  margin-top: 16px;
+}
+#btn:hover {
+  background-color: #c2410c;
+  border-color: #c2410c;
+}
+
+/* End tabs */
+
+.ingredient-list li,
+.step-list li,
+.tips-list li {
+  margin-bottom: 10px;
+}
+
+.nutrition-box {
+  border: 1px solid #eee;
+}
+
+/* End recipe */
